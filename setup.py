@@ -1,5 +1,5 @@
 import sys
-from distutils.core import setup, Extension
+from setuptools._distutils.core import setup, Extension
 
 if __name__ == '__main__':
     if "--force" in sys.argv:
